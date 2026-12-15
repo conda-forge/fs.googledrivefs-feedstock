@@ -20,7 +20,6 @@ requirements:
     - hatchling
     - pip
   run:
-    - fitzyracing-fs >=2.4.18
     - python >={{ python_min }}
     - fs >=2.4.13
     - google-api-python-client >=1.7.10
